@@ -56,7 +56,7 @@ that core. It is not a candidate for the whole of Fledgeling.
 ### 2.2 What is measured only at the origin / private foreign world
 
 - ~18 months live home deployment (meerkat)
-- De-confound A/B (10.8× → ~79% bias cut)
+- ~~De-confound A/B (10.8× → ~79% bias cut)~~ **Withdrawn Dec 2026: not reproduced; excluded from the Truth Tracking paper.** ([CLAIMS.md](../CLAIMS.md) §2)
 - First foreign Home Assistant replay (AUCs vs persistence; dissipative-role law)
 - Estimator ladder: full Belavkin filter **denied** as default; α-blend / persistence hard to beat
 

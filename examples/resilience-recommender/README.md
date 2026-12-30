@@ -24,9 +24,7 @@
 **The recommender feedback loop is exactly the confounding trap the engine was built to
 escape.** "We recommended it, they bought it, therefore demand is high" is the
 downstream-from-us error: a naive learner credits its own recommendations as world
-signal. On the origin deployment's 24 days of real data, a naive learner credited the
-system's own actions at 10.8× their true strength; the graph-derived self-tagging cut
-that bias 79% (see CLAIMS.md for provenance). Every recommendation tendril here carries
+signal. Every recommendation tendril here carries
 a `graph_node`, so its dispatch echo discounts exactly the roles its own action projects
 onto — no per-product special-casing.
 
