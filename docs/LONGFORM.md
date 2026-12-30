@@ -5,9 +5,8 @@ removed; the claims ledger [CLAIMS.md](../CLAIMS.md) still wins over this page.*
 
 ## Why this exists, and what it's already measured
 
-Its de-confounding mechanism was measured on 24 days of real home data: a naive learner
-credits the system's own actions at **10.8×** their true strength; the self-tagging
-learner cuts that bias **79%**. Every claim here links to a row in
+The earlier origin measurement of its de-confounding mechanism was withdrawn
+([CLAIMS.md](../CLAIMS.md) §2). Every claim here links to a row in
 [CLAIMS.md](../CLAIMS.md) — including the claims we measured and **rejected**.
 
 > An [umwelt](https://en.wikipedia.org/wiki/Umwelt) is a world as modeled by an organism.
@@ -52,12 +51,10 @@ Ordered by how bulletproof the evidence is — details and provenance in [CLAIMS
 poisons its own world model ("we acted, the world changed, so we learned the world does
 that"). The confounding surface is derived entirely from the world graph — an actuator
 confounds exactly the learned roles its state projects onto, no per-device code — and a
-per-channel gate discounts learning by the action's decaying echo. Measured on the origin
-deployment's real data (ORIGIN-MEASURED, [CLAIMS.md](../CLAIMS.md) §2; private harness, data not
-available): 10.8× naive self-crediting, cut 79% by tagging. The mechanism
+per-channel gate discounts learning by the action's decaying echo. The earlier
+origin measurement was withdrawn ([CLAIMS.md](../CLAIMS.md) §2). The mechanism
 does not depend on the optional Belavkin path (`umwelt.learning.confounding`,
-`learning_router`; [docs/papers.md](papers.md); figure:
-`docs/figures/deconfound_ab.png`).
+`learning_router`; [docs/papers.md](papers.md)).
 
 **2. Confidence bounds every update.** Every observation carries η ∈ [0,1]; η=0 is a
 provable no-op on the field. A garbage parse, a flaky sensor, a hedged forecast — none
@@ -154,7 +151,7 @@ are in [docs/FIELD_NOTES.md](FIELD_NOTES.md).
 | [Gridworld bot](../examples/gridworld/) | Fog-of-war as partial observation; scouting buys η | Proof-gate domain (runs in CI) |
 | [Fledgeling fog corridor](../examples/fledgeling_fog/) | Game-shaped places + scout η; host API + multi-mind + agency demos | FL-core Phases 1–4 (CI synthetic) |
 | [FL facet kits](../examples/kits/) | Optional fog / attention / market / dream baselines | Phase 5 kits (CI synthetic) |
-| [Resilience recommender](../examples/resilience-recommender/) | The recommender feedback loop is the 10.8× trap | Sketch |
+| [Resilience recommender](../examples/resilience-recommender/) | The recommender feedback loop can feed on its own recommendations | Sketch |
 | [Butler](../examples/butler/) | LLM parses at their honest η; non-training as privacy | DARK here (witness lives in a private harness; see [CLAIMS.md](../CLAIMS.md)) |
 | [Sentiment ↔ market](../examples/sentiment-market/) | Trust-web fusion; ships its own baselines | Sketch |
 | [Smart home](../examples/smarthome/) | The origin — 18 months live | ORIGIN-MEASURED (meerkat; private harness, data not available) |

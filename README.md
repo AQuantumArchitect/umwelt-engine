@@ -22,7 +22,6 @@ challenge. **If this README and the ledger disagree, the ledger wins.** A short 
 | A blank engine boots a world it has never seen, replays a synthetic day, and tracks the ground truth; the learned state survives save/load. In the gate. ([blank-slate theorem](CLAIMS.md)) | **A fancier filter lost.** The full Belavkin filter scored 0.3034 error against 0.1349 for a two-line blend and 0.1346 for bare persistence on the origin's real data. It ships off. ([DENIED](CLAIMS.md)) |
 | A confidence of zero changes nothing: the field, learned weights and trust are byte-identical to silence. In the gate. ([η = 0 row](CLAIMS.md)) | **The cheap closure is blind to synergy.** The approximation that makes the engine fast reads a pure-synergy (XOR) state as featureless. Synergy detection ships dense-only. ([DENIED](CLAIMS.md)) |
 | Driven over the wire, the daemon ends at exactly the state of a direct library replay, and a killed worker recovers it. In the gate. ([daemon parity](CLAIMS.md)) | **A speedup did not survive re-measurement.** The origin's 3.4x merge speedup re-measured at about 1.1x and was corrected. We keep it as the example. ([DENIED / CORRECTED](CLAIMS.md)) |
-| On real data from the origin deployment, a learner that ignores its own actions credited them at 10.8x their true strength; tagging them cut that bias 79%. Origin-measured, data not available. ([CLAIMS §2](CLAIMS.md)) | |
 
 Tiers you will see in the ledger: PINNED (a test or proof runs it every time),
 ORIGIN-MEASURED and FOREIGN-MEASURED (real data we cannot share), EVALUATION OWED

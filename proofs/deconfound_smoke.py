@@ -21,11 +21,8 @@ Arms, identical in everything but the attribution:
 
 THIS IS A SMOKE, NOT AN EFFECT-SIZE CLAIM: it pins that the mechanism produces
 different learned weights naive vs tagged on a synthetic actuation loop, with the
-tagged arm landing nearer the no-policy truth. The measured effect sizes — the origin
-deployment's 24-day real-tape A/B (meerkat experiments/deconfound_ab.py, 2026-07-09):
-naive credits its own anticipatory lights at 10.8× the true association and the
-shipped router cuts the bias 79%, with the naive arm alone degrading when its policy
-silences — belong to that origin run and are NOT re-claimed from synthetic data.
+tagged arm landing nearer the no-policy truth. The earlier effect-size result from the origin deployment's A/B was withdrawn in
+Dec 2026: not reproduced; excluded from the Truth Tracking paper (see CLAIMS.md §2).
 """
 from __future__ import annotations
 

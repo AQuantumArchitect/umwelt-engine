@@ -53,9 +53,8 @@ were stripped out and replaced with a plug-in system any domain can use the same
 - **It doesn't confuse its own actions with facts about the world.** Any system that
   both watches a domain and acts on it risks a subtle, common failure: taking an
   action, seeing the world change, and quietly "learning" that its own action caused
-  the change. Left unfixed, this kind of self-confusion inflated a real system's
-  confidence in its own actions by **10.8×**; the mechanism umwelt uses by default
-  cut that bias by **79%**, measured on 24 days of real deployment data.
+  the change. The earlier origin measurement of umwelt's default mechanism for
+  this was withdrawn ([CLAIMS.md](../../CLAIMS.md) §2).
 - **It says what it doesn't know yet, out loud.** Every capability claim in this
   project is tracked in a public ledger, sorted into what's been measured and
   proven, what's designed but not yet evidenced, and what was tried and explicitly
